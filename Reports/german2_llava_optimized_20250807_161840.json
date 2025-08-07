@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "german2.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161840",
+    "processing_time": 5.055338621139526,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image shows a receipt from a store named \"OVM Tankstelle\". Here are the key details I can discern:\n\n- Store/Company name: OVM Tankstelle\n- Date and time: 18.04.20 at 17:59\n- Items with prices (if listed): There is a single item listed, which appears to be \"GASOLINE,\" but the price is not visible in this image.\n- Subtotal: The subtotal is €5.99.\n- Tax amount: There is no tax amount listed on this receipt.\n- Total amount: The total amount is €5.99.\n- Payment method: The payment method is not clearly indicated on the receipt.\n\nThe receipt includes a barcode and various numbers and codes, but without clearer view of these details or additional context, it's not possible to provide more information. ",
+    "parsed_data": {
+      "company_name": "named \"OVM Tankstelle\". Here are the key details I can discern:",
+      "date": "and time: 18.04.20 at 17:59",
+      "raw_response": " The image shows a receipt from a store named \"OVM Tankstelle\". Here are the key details I can discern:\n\n- Store/Company name: OVM Tankstelle\n- Date and time: 18.04.20 at 17:59\n- Items with prices (if listed): There is a single item listed, which appears to be \"GASOLINE,\" but the price is not visible in this image.\n- Subtotal: The subtotal is €5.99.\n- Tax amount: There is no tax amount listed on this receipt.\n- Total amount: The total amount is €5.99.\n- Payment method: The payment method is not clearly indicated on the receipt.\n\nThe receipt includes a barcode and various numbers and codes, but without clearer view of these details or additional context, it's not possible to provide more information. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 5.055338621139526
+  }
+}

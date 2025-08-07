@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "german.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161835",
+    "processing_time": 6.735788583755493,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image provided appears to be a low-resolution image of a receipt, making it difficult to read some of the details. However, I'll do my best to provide the key information:\n\n- Store/Company Name: It is not clear if there is any text on the receipt that indicates the store or company name.\n- Date and Time: The date \"01.04\" is visible at the top of the receipt, but there is no time shown.\n- Items with Prices (if listed): There are two items listed, \"2x Soda\" and \"2x Salad,\" with prices of \"15\" each. The total cost of the items is \"30.\"\n- Subtotal: The subtotal before tax is also \"30.\"\n- Tax Amount: The tax amount on the receipt is \"2.89.\"\n- Total Amount: The total amount for the purchase, including tax, is \"32.89.\"\n- Payment Method: There's a field where payment details should be filled out, but the image does not provide information about the payment method used.\n\nPlease note that due to the low resolution of the image and the small size of the text, some parts of the receipt may not be fully accurate or legible. ",
+    "parsed_data": {
+      "company_name": "Name: It is not clear if there is any text on the receipt that indicates the store or company name.",
+      "date": "and Time: The date \"01.04\" is visible at the top of the receipt, but there is no time shown.",
+      "raw_response": " The image provided appears to be a low-resolution image of a receipt, making it difficult to read some of the details. However, I'll do my best to provide the key information:\n\n- Store/Company Name: It is not clear if there is any text on the receipt that indicates the store or company name.\n- Date and Time: The date \"01.04\" is visible at the top of the receipt, but there is no time shown.\n- Items with Prices (if listed): There are two items listed, \"2x Soda\" and \"2x Salad,\" with prices of \"15\" each. The total cost of the items is \"30.\"\n- Subtotal: The subtotal before tax is also \"30.\"\n- Tax Amount: The tax amount on the receipt is \"2.89.\"\n- Total Amount: The total amount for the purchase, including tax, is \"32.89.\"\n- Payment Method: There's a field where payment details should be filled out, but the image does not provide information about the payment method used.\n\nPlease note that due to the low resolution of the image and the small size of the text, some parts of the receipt may not be fully accurate or legible. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 6.735788583755493
+  }
+}

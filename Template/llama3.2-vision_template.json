@@ -1,0 +1,40 @@
+{
+  "Company Name": "WALMART",
+  "Receipt Number": "1234567890",
+  "Date": "Thu Mar 02 2023",
+  "Time": "14:30:25",
+  "Cashier": "CASHIER001",
+  "Store Location": "STORE #1234",
+  "Items": [
+    {
+      "Description": "BREAD",
+      "Quantity": "1",
+      "Unit Price": "$2.88",
+      "Total": "$2.88",
+      "Category": "GROCERY"
+    },
+    {
+      "Description": "GV PNT BUTTR",
+      "Quantity": "2",
+      "Unit Price": "$3.99",
+      "Total": "$7.98",
+      "Category": "GROCERY"
+    }
+  ],
+  "Subtotal": "$10.86",
+  "Sales Tax": "$0.87",
+  "Total": "$11.73",
+  "Payment Method": "CASH",
+  "Change": "$8.27",
+  "Receipt Layout": {
+    "Header": "Contains company name, date, time, store info",
+    "Body": "Contains itemized list of purchases",
+    "Footer": "Contains totals, tax, payment info"
+  },
+  "Processing Notes": {
+    "Image Quality": "Good",
+    "Text Clarity": "Clear",
+    "Layout Complexity": "Standard",
+    "Extraction Confidence": "High"
+  }
+}

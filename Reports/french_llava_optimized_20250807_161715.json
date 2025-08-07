@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161715",
+    "processing_time": 6.316210031509399,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image appears to be a receipt from a Quicky Hamburger restaurant. Here's the key information I can extract:\n\n- Store/Company name: \"QUICKY HAMBURGER\" is visible at the top of the receipt.\n- Date and time: The receipt is dated \"JU 29\" but the year is not fully visible, so it's uncertain. The time associated with the date is also not clearly shown in this image.\n\nThe items listed on the receipt along with their prices are as follows:\n- 1 Salad 630 (CAD)\n- 1 Hamburger 790 (CAD)\n- 2 Pepsi 1.25 each (CAD)\n- Total 13.50 (CAD)\n\nSubtotal is listed as 13.50 (CAD), but the tax amount and the total are not clearly visible in this image.\n\nThe payment method section of the receipt is partially obscured, so it's unclear if any details are included regarding payment method.\n\nPlease note that due to the angle and resolution of the image, some information may be difficult to read or accurately determine. ",
+    "parsed_data": {
+      "company_name": "name: \"QUICKY HAMBURGER\" is visible at the top of the receipt.",
+      "total": "13.50",
+      "date": "and time: The receipt is dated \"JU 29\" but the year is not fully visible, so it's uncertain. The time associated with the date is also not clearly shown in this image.",
+      "raw_response": " The image appears to be a receipt from a Quicky Hamburger restaurant. Here's the key information I can extract:\n\n- Store/Company name: \"QUICKY HAMBURGER\" is visible at the top of the receipt.\n- Date and time: The receipt is dated \"JU 29\" but the year is not fully visible, so it's uncertain. The time associated with the date is also not clearly shown in this image.\n\nThe items listed on the receipt along with their prices are as follows:\n- 1 Salad 630 (CAD)\n- 1 Hamburger 790 (CAD)\n- 2 Pepsi 1.25 each (CAD)\n- Total 13.50 (CAD)\n\nSubtotal is listed as 13.50 (CAD), but the tax amount and the total are not clearly visible in this image.\n\nThe payment method section of the receipt is partially obscured, so it's unclear if any details are included regarding payment method.\n\nPlease note that due to the angle and resolution of the image, some information may be difficult to read or accurately determine. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 6.316210031509399
+  }
+}

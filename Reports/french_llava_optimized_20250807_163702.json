@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_163702",
+    "processing_time": 11.761069774627686,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image appears to show a restaurant receipt with text and numbers. However, the resolution of the image is low, making it challenging to read all the details. Here is the information I can gather:\n\n- Store/Company name: \"QUICKY HAMBURGER\" is visible at the top of the receipt.\n- Date and time: The receipt indicates that it was dated \"JAN 25\" and issued during a service period with the time \"19:46.\"\n- Items with prices: There are items listed, but due to the image's quality, I am unable to provide specific details about the products purchased.\n- Subtotal: The subtotal is not clearly visible on this receipt.\n- Tax amount: There is a tax line, and the amount is \"0.60,\" which translates to 60 cents or 60/100th of the subtotal.\n- Total amount: The total amount is listed as \"249.53.\" This figure represents the subtotal plus tax.\n- Payment method: There is no clear indication of the payment method used on this receipt.\n\nPlease note that due to the image's quality and the small size of the text, some details may not be fully accurate or complete. ",
+    "parsed_data": {
+      "company_name": "name: \"QUICKY HAMBURGER\" is visible at the top of the receipt.",
+      "date": "and time: The receipt indicates that it was dated \"JAN 25\" and issued during a service period with the time \"19:46.\"",
+      "raw_response": " The image appears to show a restaurant receipt with text and numbers. However, the resolution of the image is low, making it challenging to read all the details. Here is the information I can gather:\n\n- Store/Company name: \"QUICKY HAMBURGER\" is visible at the top of the receipt.\n- Date and time: The receipt indicates that it was dated \"JAN 25\" and issued during a service period with the time \"19:46.\"\n- Items with prices: There are items listed, but due to the image's quality, I am unable to provide specific details about the products purchased.\n- Subtotal: The subtotal is not clearly visible on this receipt.\n- Tax amount: There is a tax line, and the amount is \"0.60,\" which translates to 60 cents or 60/100th of the subtotal.\n- Total amount: The total amount is listed as \"249.53.\" This figure represents the subtotal plus tax.\n- Payment method: There is no clear indication of the payment method used on this receipt.\n\nPlease note that due to the image's quality and the small size of the text, some details may not be fully accurate or complete. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 11.761069774627686
+  }
+}

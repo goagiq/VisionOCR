@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161343",
+    "processing_time": 12.40424108505249,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image shows a receipt with various pieces of information. Here's the key information that is visible:\n\n- Store/Company name: \"QUICKY HAMBURGER RESTAURANT\"\n- Date and time: There is no clear date, but there's a timestamp at the bottom indicating it was taken on July 26th at 9:05 AM.\n- Items with prices (if listed): There are items listed, along with their respective prices. However, due to the resolution of the image, the specific details about each item and their prices are not clearly visible.\n- Subtotal: The subtotal amount is not directly stated on this receipt.\n- Tax amount: A tax line item is included in the total, but the exact amount is not clear due to the image quality.\n- Total amount: The total amount is listed as \"10.50,\" which appears to be the sum of all items plus any additional costs or taxes.\n- Payment method: There's an indication that a card was used for payment, but no specific details about the type of card or transaction number are visible in the image.\n\nPlease note that due to the resolution and angle of the photo, some information is not fully legible or may be obscured by the quality of the image. ",
+    "parsed_data": {
+      "company_name": "name: \"QUICKY HAMBURGER RESTAURANT\"",
+      "total": ",",
+      "date": "and time: There is no clear date, but there's a timestamp at the bottom indicating it was taken on July 26th at 9:05 AM.",
+      "raw_response": " The image shows a receipt with various pieces of information. Here's the key information that is visible:\n\n- Store/Company name: \"QUICKY HAMBURGER RESTAURANT\"\n- Date and time: There is no clear date, but there's a timestamp at the bottom indicating it was taken on July 26th at 9:05 AM.\n- Items with prices (if listed): There are items listed, along with their respective prices. However, due to the resolution of the image, the specific details about each item and their prices are not clearly visible.\n- Subtotal: The subtotal amount is not directly stated on this receipt.\n- Tax amount: A tax line item is included in the total, but the exact amount is not clear due to the image quality.\n- Total amount: The total amount is listed as \"10.50,\" which appears to be the sum of all items plus any additional costs or taxes.\n- Payment method: There's an indication that a card was used for payment, but no specific details about the type of card or transaction number are visible in the image.\n\nPlease note that due to the resolution and angle of the photo, some information is not fully legible or may be obscured by the quality of the image. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 12.40424108505249
+  }
+}

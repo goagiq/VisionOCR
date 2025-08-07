@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "source_file": "thumbnail.jpeg",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161855",
+    "processing_time": 0.896517276763916,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_text": "try\nMART\n\nhtte://www.hmart.com\n321 Broad Ave\nPideetield, Nd. 07657\nui 3 9600\nNour Cashier was SAIDA SALAZAR\n\nCHOBANI ZR VANILLA 5.99 F\nRegular Price 7.99 , You saved 2.00\n2.86 Ib @ 3.99 /lb\n\nwT GRN SEEDLESS GRAPE 10.21 F\n2.30 1b @ 3.99 /Ib\nCe oGRN SEEDLESS GRAPE 9.18 F\n#HART SMART HE 03013)\nHRKw FCHEGG Gun _ = Sek\nMRKW TCHTEO gue cay\nCHOBANT 2R STRAUBE 35 e\n6 @2.49\n\nGARLIC PACK\nHONEY MANGO Box\nORRI MANDARN 4 BOXPC\n\n12.45 F\n16,995\n\n19) 99s—\n\nRegular Price 25,99 » You saved 6.00,\nsc AC - ORRI MANDARN 4,00-F\nREUSABLE BAG US\n\nVise Credit -\nACCOUNT NUMBER: *#x#%%84%x4%1889\nAPPROVAL CODE: 0390370\n\nSEQUENCE NUMBER: 6458\nTOTAL AMOUNT: $98.56\nRESPONSE CODE: APPROVED\niad 02:08pm 120 6\nVisa ae\noaeR OF ITEMS SOLD *\n",
+    "parsed_data": {
+      "Company Name": "MART",
+      "Total": "98.56",
+      "Items": [
+        {
+          "description": "htte://www.hmart.com",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "321 Broad Ave",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Pideetield, Nd. 07657",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "ui 3 9600",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Nour Cashier was SAIDA SALAZAR",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "CHOBANI ZR VANILLA 5.99 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Regular Price 7.99 , You saved 2.00",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "2.86 Ib @ 3.99 /lb",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "wT GRN SEEDLESS GRAPE 10.21 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "2.30 1b @ 3.99 /Ib",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Ce oGRN SEEDLESS GRAPE 9.18 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "#HART SMART HE 03013)",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "HRKw FCHEGG Gun _ = Sek",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "MRKW TCHTEO gue cay",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "CHOBANT 2R STRAUBE 35 e",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "6 @2.49",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GARLIC PACK",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "HONEY MANGO Box",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "ORRI MANDARN 4 BOXPC",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "12.45 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        }
+      ],
+      "raw_text": "try\nMART\n\nhtte://www.hmart.com\n321 Broad Ave\nPideetield, Nd. 07657\nui 3 9600\nNour Cashier was SAIDA SALAZAR\n\nCHOBANI ZR VANILLA 5.99 F\nRegular Price 7.99 , You saved 2.00\n2.86 Ib @ 3.99 /lb\n\nwT GRN SEEDLESS GRAPE 10.21 F\n2.30 1b @ 3.99 /Ib\nCe oGRN SEEDLESS GRAPE 9.18 F\n#HART SMART HE 03013)\nHRKw FCHEGG Gun _ = Sek\nMRKW TCHTEO gue cay\nCHOBANT 2R STRAUBE 35 e\n6 @2.49\n\nGARLIC PACK\nHONEY MANGO Box\nORRI MANDARN 4 BOXPC\n\n12.45 F\n16,995\n\n19) 99s—\n\nRegular Price 25,99 » You saved 6.00,\nsc AC - ORRI MANDARN 4,00-F\nREUSABLE BAG US\n\nVise Credit -\nACCOUNT NUMBER: *#x#%%84%x4%1889\nAPPROVAL CODE: 0390370\n\nSEQUENCE NUMBER: 6458\nTOTAL AMOUNT: $98.56\nRESPONSE CODE: APPROVED\niad 02:08pm 120 6\nVisa ae\noaeR OF ITEMS SOLD *\n"
+    },
+    "extraction_method": "traditional_ocr",
+    "confidence": "high",
+    "processing_time": 0.896517276763916
+  }
+}

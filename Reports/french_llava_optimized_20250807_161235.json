@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:7b",
+    "extraction_timestamp": "20250807_161235",
+    "processing_time": 0.3330399990081787,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "error": "PDF to image processing failed: name 'cv2' is not defined",
+    "processing_time": 0.3330399990081787
+  }
+}

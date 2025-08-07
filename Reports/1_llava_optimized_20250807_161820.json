@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "source_file": "1.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161820",
+    "processing_time": 5.137936353683472,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image displays a receipt with the following key information:\n\n- Store/Company name: Not visible\n- Date and time: \"Sunday, November 1, 2015\" at the top of the receipt\n- Items with prices (if listed): No explicit list of items with their respective prices is provided. There are a few lines that might indicate item descriptions or quantities but are not clear enough to discern what they refer to.\n- Subtotal: $7.00\n- Tax amount: 0.00\n- Total amount: 7.00\n- Payment method: Not visible\n\nPlease note that the image resolution is low, making some of the text difficult to read and interpret. The numbers in the subtotal line are clear but the details of the items are not legible due to the image quality. ",
+    "parsed_data": {
+      "company_name": "name: Not visible",
+      "total": "7.00",
+      "date": "and time: \"Sunday, November 1, 2015\" at the top of the receipt",
+      "raw_response": " The image displays a receipt with the following key information:\n\n- Store/Company name: Not visible\n- Date and time: \"Sunday, November 1, 2015\" at the top of the receipt\n- Items with prices (if listed): No explicit list of items with their respective prices is provided. There are a few lines that might indicate item descriptions or quantities but are not clear enough to discern what they refer to.\n- Subtotal: $7.00\n- Tax amount: 0.00\n- Total amount: 7.00\n- Payment method: Not visible\n\nPlease note that the image resolution is low, making some of the text difficult to read and interpret. The numbers in the subtotal line are clear but the details of the items are not legible due to the image quality. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 5.137936353683472
+  }
+}

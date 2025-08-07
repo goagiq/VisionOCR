@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "source_file": "german3.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161849",
+    "processing_time": 8.797420740127563,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image provided shows a photograph of a receipt from a café or restaurant. Here is the key information extracted from the image:\n\n- Store/Company name: Not visible or identifiable in this image.\n- Date and time: 10.05.2013 at 17:48.\n- Items with prices (if listed):\n   - \"Cappuccino\" - 3,90€\n   - \"Espresso\" - 2,60€\n   - \"Bier\" - 3,50€\n   - \"Schoko Milch\" - 1,70€\n   - \"Melange\" - 1,40€\n   - \"Eispee\" - 2,60€\n- Subtotal: 11,40€\n- Tax amount: 1,85€ (which is 16% of the subtotal, as indicated by the \"MWSt\" at 15%, amounting to 1,85€)\n- Total amount: 13,25€ (subtotal + tax)\n- Payment method: The receipt indicates that a credit card was used for payment, but no further details about the specific card or its number are visible.\n\nPlease note that some of the items listed (\"Melange\" and \"Eispee\") might be variations of coffee drinks, as they often include different syrups, milks, or additional ingredients. The items list prices in euros (€), suggesting a European location, possibly Germany given the language used on the receipt. The \"MWSt\" stands for Mehrwertsteuer, which is German for Value Added Tax (VAT). ",
+    "parsed_data": {
+      "company_name": "name: Not visible or identifiable in this image.",
+      "total": "11,40",
+      "date": "and time: 10.05.2013 at 17:48.",
+      "raw_response": " The image provided shows a photograph of a receipt from a café or restaurant. Here is the key information extracted from the image:\n\n- Store/Company name: Not visible or identifiable in this image.\n- Date and time: 10.05.2013 at 17:48.\n- Items with prices (if listed):\n   - \"Cappuccino\" - 3,90€\n   - \"Espresso\" - 2,60€\n   - \"Bier\" - 3,50€\n   - \"Schoko Milch\" - 1,70€\n   - \"Melange\" - 1,40€\n   - \"Eispee\" - 2,60€\n- Subtotal: 11,40€\n- Tax amount: 1,85€ (which is 16% of the subtotal, as indicated by the \"MWSt\" at 15%, amounting to 1,85€)\n- Total amount: 13,25€ (subtotal + tax)\n- Payment method: The receipt indicates that a credit card was used for payment, but no further details about the specific card or its number are visible.\n\nPlease note that some of the items listed (\"Melange\" and \"Eispee\") might be variations of coffee drinks, as they often include different syrups, milks, or additional ingredients. The items list prices in euros (€), suggesting a European location, possibly Germany given the language used on the receipt. The \"MWSt\" stands for Mehrwertsteuer, which is German for Value Added Tax (VAT). "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 8.797420740127563
+  }
+}

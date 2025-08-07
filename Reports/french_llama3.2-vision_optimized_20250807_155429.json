@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "source_file": "french.png",
+    "model_used": "llama3.2-vision:latest",
+    "extraction_timestamp": "20250807_155429",
+    "processing_time": 0.5246326923370361,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_text": "Quality Hamburger Restaurant\nitp: //w a quick-restaurants-cown\n\n26 Av. du Pont Neut\n74960 CRAN\n@ une r«\n\nJEU 26 JUIN 2008\n\nADDITION #457169-1\nCOMMANDE #1124\n\n1 SUPREME CHEESE 4.50\n1 VITTEL 33¢L. 2.30\n1 SALADE MIXTE 06 2.70\n1 SCE MOUT. gratuite 0.00\n1 XL O8F BURGER 5.10\n1.COCA 50CL 2.55\n1 CHEESY 08F 2.20\n\nSOUS-TOTAL 3 18.34\n\nTVA 5.5 (A EMPORTER) 1.01\nTOTAL 19.35\n\nPrix Nets Service Compris\nMerci et a Bientot\nStret 40801025400022\nDRIVE\nC1 DRIVE\nHeure: 20:24 1 CLIENT\nNOUS C'EST LE GOUT\n\nVOUS AVEZ ETE SERVI\nPAR + 45 Marylin\nAIEMENT CARTE ; = 19.35\n",
+    "parsed_data": {
+      "Company Name": "Quality Hamburger Restaurant",
+      "Total": "19.35",
+      "Items": [
+        {
+          "description": "Quality Hamburger Restaurant",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "itp: //w a quick-restaurants-cown",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "26 Av. du Pont Neut",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "74960 CRAN",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "@ une r«",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "JEU 26 JUIN 2008",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "ADDITION #457169-1",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "COMMANDE #1124",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "1 SUPREME CHEESE 4.50",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "1 VITTEL 33¢L. 2.30",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "1 SALADE MIXTE 06 2.70",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "1 SCE MOUT. gratuite 0.00",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "1 XL O8F BURGER 5.10",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "1.COCA 50CL 2.55",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "1 CHEESY 08F 2.20",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "SOUS-TOTAL 3 18.34",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "TVA 5.5 (A EMPORTER) 1.01",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Prix Nets Service Compris",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Merci et a Bientot",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Stret 40801025400022",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        }
+      ],
+      "raw_text": "Quality Hamburger Restaurant\nitp: //w a quick-restaurants-cown\n\n26 Av. du Pont Neut\n74960 CRAN\n@ une r«\n\nJEU 26 JUIN 2008\n\nADDITION #457169-1\nCOMMANDE #1124\n\n1 SUPREME CHEESE 4.50\n1 VITTEL 33¢L. 2.30\n1 SALADE MIXTE 06 2.70\n1 SCE MOUT. gratuite 0.00\n1 XL O8F BURGER 5.10\n1.COCA 50CL 2.55\n1 CHEESY 08F 2.20\n\nSOUS-TOTAL 3 18.34\n\nTVA 5.5 (A EMPORTER) 1.01\nTOTAL 19.35\n\nPrix Nets Service Compris\nMerci et a Bientot\nStret 40801025400022\nDRIVE\nC1 DRIVE\nHeure: 20:24 1 CLIENT\nNOUS C'EST LE GOUT\n\nVOUS AVEZ ETE SERVI\nPAR + 45 Marylin\nAIEMENT CARTE ; = 19.35\n"
+    },
+    "extraction_method": "traditional_ocr",
+    "confidence": "high",
+    "processing_time": 0.5246326923370361
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:7b",
+    "extraction_timestamp": "20250807_161315",
+    "processing_time": 0.5975329875946045,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "error": "Vision model failed: model \"llava:7b\" not found, try pulling it first (status code: 404)",
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "pdf_processing": true,
+    "processing_time": 0.5975329875946045
+  }
+}

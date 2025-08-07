@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_164010",
+    "processing_time": 6.154835224151611,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image appears to show a receipt from a fast food restaurant named \"QUICKY HAMBURGER RESTAURANT\". The date on the receipt is February 28th, and the time at the top right corner reads \"17:05\".\n\nThe items purchased include:\n- Salade (3.50)\n- Cheeseburger (6.95)\n- Chicken Burger (5.95)\n- French Fries (2.20)\n\nAdditionally, the receipt lists a beverage priced at 1.40, a total of 18.30, and it is noted that \"COCA COLA\" was added to the order. The subtotal is shown as 17.50, with tax amounting to 0.80, making the final amount paid 18.30.\n\nThe payment method on the receipt indicates \"PAYEUR\".\n\nPlease note that due to the low resolution and angle of the image, some information might be less clear or accurate than if it were a high-resolution photograph viewed directly. ",
+    "parsed_data": {
+      "date": "on the receipt is February 28th, and the time at the top right corner reads \"17:05\".",
+      "raw_response": " The image appears to show a receipt from a fast food restaurant named \"QUICKY HAMBURGER RESTAURANT\". The date on the receipt is February 28th, and the time at the top right corner reads \"17:05\".\n\nThe items purchased include:\n- Salade (3.50)\n- Cheeseburger (6.95)\n- Chicken Burger (5.95)\n- French Fries (2.20)\n\nAdditionally, the receipt lists a beverage priced at 1.40, a total of 18.30, and it is noted that \"COCA COLA\" was added to the order. The subtotal is shown as 17.50, with tax amounting to 0.80, making the final amount paid 18.30.\n\nThe payment method on the receipt indicates \"PAYEUR\".\n\nPlease note that due to the low resolution and angle of the image, some information might be less clear or accurate than if it were a high-resolution photograph viewed directly. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 6.154835224151611
+  }
+}

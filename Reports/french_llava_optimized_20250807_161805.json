@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161805",
+    "processing_time": 7.571943998336792,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image shows a receipt from a restaurant named \"Quicky Hamburger,\" with an address listed as \"Gran 54.\" The date and time of the transaction are not visible in this section of the image.\n\nThe items purchased include:\n- Salad $3.20\n- 1/6 Burger $7.80\n- Chicken Sandwich $7.90\n- Cheese Sandwich $8.20\n- Bacon Sandwich $9.90\n- Fries (likely frites) $2.50\n- Drinks, which are not fully visible but include a soft drink for $1.50, \"Coke\" for $1.70, and \"Soda\" for $1.80.\n\nThe subtotal of the items is $23.90, and there is tax added, making the total $26.70. The payment method indicated on the receipt is not entirely clear due to the quality of the image; however, it appears to be a credit card transaction. The numbers \"1112\" can be seen, which are likely the last four digits of the credit card used for the purchase.\n\nThere's also a note that says \"J'ai pas de carte,\" which translates from French to \"I don't have a card.\" This could possibly refer to a different type of transaction or an alternative payment method being used, but it's not clear without additional context. ",
+    "parsed_data": {
+      "total": "26.70",
+      "date": "and time of the transaction are not visible in this section of the image.",
+      "raw_response": " The image shows a receipt from a restaurant named \"Quicky Hamburger,\" with an address listed as \"Gran 54.\" The date and time of the transaction are not visible in this section of the image.\n\nThe items purchased include:\n- Salad $3.20\n- 1/6 Burger $7.80\n- Chicken Sandwich $7.90\n- Cheese Sandwich $8.20\n- Bacon Sandwich $9.90\n- Fries (likely frites) $2.50\n- Drinks, which are not fully visible but include a soft drink for $1.50, \"Coke\" for $1.70, and \"Soda\" for $1.80.\n\nThe subtotal of the items is $23.90, and there is tax added, making the total $26.70. The payment method indicated on the receipt is not entirely clear due to the quality of the image; however, it appears to be a credit card transaction. The numbers \"1112\" can be seen, which are likely the last four digits of the credit card used for the purchase.\n\nThere's also a note that says \"J'ai pas de carte,\" which translates from French to \"I don't have a card.\" This could possibly refer to a different type of transaction or an alternative payment method being used, but it's not clear without additional context. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 7.571943998336792
+  }
+}

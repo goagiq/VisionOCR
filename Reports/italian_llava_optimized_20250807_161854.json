@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "source_file": "italian.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161854",
+    "processing_time": 4.937282562255859,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The receipt displays a transaction for Rinascente, which is a store. Here's the key information I can discern from the image:\n\n- Store Name: Rinascente\n- Date and Time: February 25th, 2017 at 6:35 PM\n- Payment Method: The payment method is not fully visible, but it appears to be a debit or credit card transaction.\n\nThe items purchased are listed with their respective prices, but the image does not allow for clear reading of the text. Therefore, I cannot provide the details of the items or their prices.\n\nThe subtotal, tax amount, and total amount are also not clearly visible in this particular section of the receipt.\n\nPlease note that the resolution of the image is quite low, making it challenging to accurately read any additional information about the products purchased or the specific payment method used. ",
+    "parsed_data": {
+      "company_name": "Name: Rinascente",
+      "total": ",",
+      "date": "and Time: February 25th, 2017 at 6:35 PM",
+      "raw_response": " The receipt displays a transaction for Rinascente, which is a store. Here's the key information I can discern from the image:\n\n- Store Name: Rinascente\n- Date and Time: February 25th, 2017 at 6:35 PM\n- Payment Method: The payment method is not fully visible, but it appears to be a debit or credit card transaction.\n\nThe items purchased are listed with their respective prices, but the image does not allow for clear reading of the text. Therefore, I cannot provide the details of the items or their prices.\n\nThe subtotal, tax amount, and total amount are also not clearly visible in this particular section of the receipt.\n\nPlease note that the resolution of the image is quite low, making it challenging to accurately read any additional information about the products purchased or the specific payment method used. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 4.937282562255859
+  }
+}

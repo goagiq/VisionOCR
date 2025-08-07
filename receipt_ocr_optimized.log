@@ -1,0 +1,20 @@
+2025-08-07 16:40:04,447 - INFO - Checking compatibility for model: llava:latest
+2025-08-07 16:40:04,474 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/show "HTTP/1.1 200 OK"
+2025-08-07 16:40:04,475 - INFO - Initialized OptimizedReceiptOCRScanner with model: llava:latest
+2025-08-07 16:40:04,476 - INFO - Max image size: 800px, Grayscale: True
+2025-08-07 16:40:04,476 - INFO - Hybrid OCR: True
+2025-08-07 16:40:04,477 - INFO - Found 1 supported files to process
+2025-08-07 16:40:04,477 - INFO - Processing 1/1: french.pdf
+2025-08-07 16:40:04,478 - INFO - Starting optimized processing of french.pdf
+2025-08-07 16:40:04,478 - INFO - Processing french.pdf with optimized pipeline
+2025-08-07 16:40:04,478 - INFO - Processing PDF file: french.pdf
+2025-08-07 16:40:04,597 - INFO - PDF analysis: {'type': 'image', 'pages': 1, 'text_length': 0}
+2025-08-07 16:40:04,598 - INFO - PDF is image-based - converting to image for vision processing
+2025-08-07 16:40:04,598 - INFO - Converting PDF to image for vision processing: french.pdf
+2025-08-07 16:40:04,795 - INFO - Cropped from 1584x1224 to 501x874
+2025-08-07 16:40:04,807 - INFO - Resized PDF image from (458, 800) to (458, 800)
+2025-08-07 16:40:04,952 - INFO - PDF converted to PNG: 198087 bytes
+2025-08-07 16:40:10,631 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-07 16:40:10,634 - INFO - Results saved to Reports\french_llava_optimized_20250807_164010.json
+2025-08-07 16:40:10,634 - INFO - Completed processing french.pdf in 6.15s
+2025-08-07 16:40:10,634 - INFO - Successfully processed french.pdf

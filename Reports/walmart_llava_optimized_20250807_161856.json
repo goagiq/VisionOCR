@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "source_file": "walmart.png",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161856",
+    "processing_time": 1.0909700393676758,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_text": "Walmart >)<\n\nSave money. Live better.\n\n(813) 932-0562\nManaser COLLEEN BRICKEY\n8885 N FLORIDA AVE\nTAMPA FL 33604\nST# 5221 OP pelt ae 06 TR pease\nBREAD 007225003712 F\nBREAD dor2se008\"12 F\nGV PNT BUTTR 007874237003 F\nGV PNT BUTTR 007874237003 F\nGV PNT BUTTR 007874237003 F\nGV PNT BUTTR 007874237003 F\nGV PARM 1602 007874201510 F\nGV CHNK CHKN 007874206784 F\nGV CHNK CHKN 007874206784 F\n12 CT NITRIL 073191913822\nFOLGERS 002550000377 F\nSC TWIST UP 007874222682 F\nEGGS 060538871459 F\nSUBTOTAL\n\nTAX 1 7,000 %\nTOTAL\nDEBIT TEND\nCHANGE DUE 0:00\n\noxz2zxzz0zzzz2z2=z\n\na\n\nOD-CON—=auWUWNN\n100000 8 3.0 000 0000.00 00 00\nGN B00 -B 00 00 00 CO 00 -B -A -B A O00\n\na»\nRo\nPATA\nos\n\nEFT DEBIT PAY FROM PRIMARY\n\nACCOUNT : 6259\n\n46.30 TOTAL PURCHASE\n\nPAYMENT ee DEBIT NOT AVAILABLE\n11/06/11 02:21:54\n\nEFT DEBIT PAY FROM PRIMARY\nACCOUNT 5259\n46.30 TOTAL PURCHASE\nREF # 131000195280\nNETWORK ID. 0071 APPR CODE 297664\n11/06/11 02:22:54\n\n# ITEMS a 13\n\nil Hil i ii i 0\n\nLayaway is back lectronics\nTous, and Jewelry. *ositite 12/16/11\n11/06/11 02:22:59\n\n",
+    "parsed_data": {
+      "Company Name": "Walmart >)<",
+      "Total": "46.30",
+      "Date": "11/06/11",
+      "Items": [
+        {
+          "description": "Walmart >)<",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Save money. Live better.",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "(813) 932-0562",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "Manaser COLLEEN BRICKEY",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "8885 N FLORIDA AVE",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "TAMPA FL 33604",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "ST# 5221 OP pelt ae 06 TR pease",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "BREAD 007225003712 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "BREAD dor2se008\"12 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GV PNT BUTTR 007874237003 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GV PNT BUTTR 007874237003 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GV PNT BUTTR 007874237003 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GV PNT BUTTR 007874237003 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GV PARM 1602 007874201510 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GV CHNK CHKN 007874206784 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "GV CHNK CHKN 007874206784 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "12 CT NITRIL 073191913822",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "FOLGERS 002550000377 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "SC TWIST UP 007874222682 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        },
+        {
+          "description": "EGGS 060538871459 F",
+          "quantity": "1",
+          "unit_price": "",
+          "total": "",
+          "category": ""
+        }
+      ],
+      "raw_text": "Walmart >)<\n\nSave money. Live better.\n\n(813) 932-0562\nManaser COLLEEN BRICKEY\n8885 N FLORIDA AVE\nTAMPA FL 33604\nST# 5221 OP pelt ae 06 TR pease\nBREAD 007225003712 F\nBREAD dor2se008\"12 F\nGV PNT BUTTR 007874237003 F\nGV PNT BUTTR 007874237003 F\nGV PNT BUTTR 007874237003 F\nGV PNT BUTTR 007874237003 F\nGV PARM 1602 007874201510 F\nGV CHNK CHKN 007874206784 F\nGV CHNK CHKN 007874206784 F\n12 CT NITRIL 073191913822\nFOLGERS 002550000377 F\nSC TWIST UP 007874222682 F\nEGGS 060538871459 F\nSUBTOTAL\n\nTAX 1 7,000 %\nTOTAL\nDEBIT TEND\nCHANGE DUE 0:00\n\noxz2zxzz0zzzz2z2=z\n\na\n\nOD-CON—=auWUWNN\n100000 8 3.0 000 0000.00 00 00\nGN B00 -B 00 00 00 CO 00 -B -A -B A O00\n\na»\nRo\nPATA\nos\n\nEFT DEBIT PAY FROM PRIMARY\n\nACCOUNT : 6259\n\n46.30 TOTAL PURCHASE\n\nPAYMENT ee DEBIT NOT AVAILABLE\n11/06/11 02:21:54\n\nEFT DEBIT PAY FROM PRIMARY\nACCOUNT 5259\n46.30 TOTAL PURCHASE\nREF # 131000195280\nNETWORK ID. 0071 APPR CODE 297664\n11/06/11 02:22:54\n\n# ITEMS a 13\n\nil Hil i ii i 0\n\nLayaway is back lectronics\nTous, and Jewelry. *ositite 12/16/11\n11/06/11 02:22:59\n\n"
+    },
+    "extraction_method": "traditional_ocr",
+    "confidence": "high",
+    "processing_time": 1.0909700393676758
+  }
+}

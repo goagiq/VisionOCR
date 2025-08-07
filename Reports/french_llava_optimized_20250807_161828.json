@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "source_file": "french.pdf",
+    "model_used": "llava:latest",
+    "extraction_timestamp": "20250807_161828",
+    "processing_time": 8.747617959976196,
+    "optimization_settings": {
+      "max_image_size": 800,
+      "use_grayscale": true,
+      "use_hybrid_ocr": true,
+      "compression_quality": 85
+    }
+  },
+  "results": {
+    "raw_response": " The image provided appears to be a receipt from a restaurant named \"QUICKY HAMBURGER RESTAURANT.\" Below are the key pieces of information visible on the receipt:\n\n- Date and Time: The date is \"JUE 20,\" which means \"Tuesday\" in French, but no specific year is shown. No time is visible on the receipt.\n- Items with prices (if listed): There are several items listed with their prices. Here's a breakdown of what I can see:\n  - 1 piece of salmon costs 12.50€.\n  - 1 cup of coffee costs 3.75€.\n  - 1 piece of cake costs 6.90€.\n  - There is an additional order for 1 piece of salmon at a price of 12.50€.\n  - An additional order for 1 piece of cake at a price of 6.90€.\n- Subtotal: The subtotal amount is 34.55€.\n- Tax amount: There is a tax amount listed as 2.95€.\n- Total amount: The total amount is 37.50€.\n- Payment method: The payment method is not specified on the visible part of the receipt.\n\nPlease note that due to the low resolution and angle of the image, some details might be unclear or missing. For example, the specific time when the transaction took place is not visible, nor is any additional information such as the server's name, the method of payment used (e.g., cash, card), or a breakdown of any condiments or additions ordered. ",
+    "parsed_data": {
+      "date": "and Time: The date is \"JUE 20,\" which means \"Tuesday\" in French, but no specific year is shown. No time is visible on the receipt.",
+      "raw_response": " The image provided appears to be a receipt from a restaurant named \"QUICKY HAMBURGER RESTAURANT.\" Below are the key pieces of information visible on the receipt:\n\n- Date and Time: The date is \"JUE 20,\" which means \"Tuesday\" in French, but no specific year is shown. No time is visible on the receipt.\n- Items with prices (if listed): There are several items listed with their prices. Here's a breakdown of what I can see:\n  - 1 piece of salmon costs 12.50€.\n  - 1 cup of coffee costs 3.75€.\n  - 1 piece of cake costs 6.90€.\n  - There is an additional order for 1 piece of salmon at a price of 12.50€.\n  - An additional order for 1 piece of cake at a price of 6.90€.\n- Subtotal: The subtotal amount is 34.55€.\n- Tax amount: There is a tax amount listed as 2.95€.\n- Total amount: The total amount is 37.50€.\n- Payment method: The payment method is not specified on the visible part of the receipt.\n\nPlease note that due to the low resolution and angle of the image, some details might be unclear or missing. For example, the specific time when the transaction took place is not visible, nor is any additional information such as the server's name, the method of payment used (e.g., cash, card), or a breakdown of any condiments or additions ordered. "
+    },
+    "extraction_method": "pdf_image_conversion_pymupdf",
+    "model_used": "llava:latest",
+    "pdf_processing": true,
+    "processing_time": 8.747617959976196
+  }
+}
